@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nudge — Product Showcase Deck</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg:#F0FDFA; --card:#FFFFFF; --fg:#134E4A; --muted:#334155; --primary:#0D9488; --accent:#EA580C; --border:#99F6E4; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'Plus Jakarta Sans',system-ui,sans-serif; background:var(--bg); color:var(--fg); min-height:100dvh; display:flex; flex-direction:column; justify-content:space-between; padding:2rem; }
+    .slide { display:none; max-width:960px; margin:auto; width:100%; background:var(--card); border:3px solid var(--border); border-radius:28px; padding:3rem; }
+    .slide.active { display:block; }
+    .badge { display:inline-block; background:var(--accent); color:#FFF; font-weight:700; padding:0.35rem 0.9rem; border-radius:999px; font-size:0.85rem; margin-bottom:1.25rem; }
+    h1 { font-size:clamp(2rem,5vw,3.2rem); line-height:1.15; margin-bottom:1rem; }
+    p { font-size:1.2rem; line-height:1.6; color:var(--muted); margin-bottom:1.5rem; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1rem; margin-top:1.5rem; }
+    .box { border:2px solid var(--border); border-radius:20px; padding:1.25rem; background:var(--bg); }
+    .box h3 { color:var(--primary); margin-bottom:0.5rem; font-size:1.15rem; }
+    .box p { font-size:0.98rem; margin:0; }
+    .nav { display:flex; justify-content:center; align-items:center; gap:1rem; padding-top:1.5rem; }
+    button, a.cta { cursor:pointer; font-family:inherit; font-weight:700; font-size:1rem; padding:0.85rem 1.5rem; border-radius:16px; border:2px solid var(--primary); background:var(--card); color:var(--fg); text-decoration:none; }
+    a.cta { background:var(--accent); border-color:var(--accent); color:#FFF; }
+  </style>
+</head>
+<body>
+  <section class="slide active">
+    <span class="badge">Slide 1 / 3 — Daily Friction</span>
+    <h1>Nudge: Speak Once, Organize Your Entire Day</h1>
+    <p>Say &ldquo;Besok jam 10 bimbingan, beli galon, makan siang 25rb&rdquo; — Nudge splits it automatically into Schedules, Tasks, and Rupiah Expenses.</p>
+    <a class="cta" href="/">Open Live Nudge App</a>
+  </section>
+
+  <section class="slide">
+    <span class="badge">Slide 2 / 3 — Architecture</span>
+    <h1>Sub-100ms Hybrid Voice &amp; AI Pipeline</h1>
+    <div class="grid">
+      <div class="box"><h3>One-Handed iOS UX</h3><p>Thumb-zone voice button + native iPhone keyboard dictation support.</p></div>
+      <div class="box"><h3>Hybrid AI + Local</h3><p>Qwen2.5-7B-Instruct LLM backed by a deterministic Rupiah &amp; time parser.</p></div>
+      <div class="box"><h3>1-Tap WhatsApp Copy</h3><p>Export clean daily summaries of events, tasks, and total spending.</p></div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <span class="badge">Slide 3 / 3 — Try on iPhone</span>
+    <h1>Ready on Your iPhone Home Screen</h1>
+    <p>1. Open Nudge in iPhone Safari.<br/>2. Tap Share → Add to Home Screen.<br/>3. Tap a sample phrase or dictate with your voice!</p>
+    <a class="cta" href="/">Launch Nudge Now</a>
+  </section>
+
+  <nav class="nav" aria-label="Slide navigation">
+    <button type="button" onclick="step(-1)">Previous</button>
+    <span id="counter">1 / 3</span>
+    <button type="button" onclick="step(1)">Next</button>
+  </nav>
+
+  <script>
+    let idx = 0;
+    const slides = document.querySelectorAll('.slide');
+    function step(d) {
+      slides[idx].classList.remove('active');
+      idx = (idx + d + slides.length) % slides.length;
+      slides[idx].classList.add('active');
+      document.getElementById('counter').textContent = (idx + 1) + ' / ' + slides.length;
+    }
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') step(1);
+      if (e.key === 'ArrowLeft') step(-1);
+    });
+  </script>
+</body>
+</html>

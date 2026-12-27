@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" fill="none">
+  <rect width="1280" height="640" rx="32" fill="#F0FDFA"/>
+  <rect x="32" y="32" width="1216" height="576" rx="24" fill="#FFFFFF" stroke="#99F6E4" stroke-width="4"/>
+  <g transform="translate(136, 166)">
+    <rect width="140" height="140" rx="36" fill="#0D9488"/>
+    <rect x="28" y="54" width="14" height="34" rx="7" fill="#F0FDFA"/>
+    <rect x="49" y="38" width="14" height="66" rx="7" fill="#F0FDFA"/>
+    <rect x="70" y="24" width="14" height="92" rx="7" fill="#EA580C"/>
+    <rect x="91" y="42" width="14" height="56" rx="7" fill="#F0FDFA"/>
+  </g>
+  <text x="312" y="232" fill="#134E4A" font-family="system-ui, -apple-system, sans-serif" font-size="76" font-weight="800">Nudge</text>
+  <text x="312" y="290" fill="#0D9488" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700">One-Handed Voice-to-Action Daily Organizer for iPhone</text>
+  <text x="136" y="388" fill="#334155" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="500">Speak naturally once — automatically split into Schedules, Tasks, and Rupiah Expenses.</text>
+  <g transform="translate(136, 444)">
+    <rect width="230" height="56" rx="16" fill="#EA580C"/>
+    <text x="115" y="36" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="800">1-Tap Voice Note</text>
+    <rect x="250" width="260" height="56" rx="16" fill="#F0FDFA" stroke="#0D9488" stroke-width="3"/>
+    <text x="380" y="36" text-anchor="middle" fill="#134E4A" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700">Qwen2.5 + Instant Engine</text>
+    <rect x="530" width="250" height="56" rx="16" fill="#F0FDFA" stroke="#99F6E4" stroke-width="3"/>
+    <text x="655" y="36" text-anchor="middle" fill="#134E4A" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700">iOS Standalone PWA</text>
+  </g>
+</svg>
