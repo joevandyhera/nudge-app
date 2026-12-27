@@ -4,8 +4,8 @@
 
 **Nudge** turns casual spoken thoughts into structured **Schedules**, **Tasks (To-Do)**, and **Rupiah Expense Logs** — built mobile-first for one-handed use on iPhone.
 
-- **Live App (iPhone PWA):** https://nudge-app-joevandyhera.vercel.app
-- **Interactive Showcase Deck:** https://nudge-app-joevandyhera.vercel.app/showcase.html
+- **Live App (iPhone PWA):** https://nudge-app-beige.vercel.app
+- **Interactive Showcase Deck:** https://nudge-app-beige.vercel.app/showcase.html
 
 ## Key Features
 - **Speak Once, Organize Everything:** Say *"Besok jam 10 bimbingan skripsi, beli galon, makan siang 25rb"* and Nudge splits it into **Schedule**, **Tasks**, and **Expenses** automatically.
@@ -17,7 +17,7 @@
 - **1-Tap Daily Summary Export:** Copy formatted daily schedules, tasks, and total Rupiah expenses straight to WhatsApp or Apple Notes.
 
 ## Try on iPhone (PWA)
-1. Open **https://nudge-app-joevandyhera.vercel.app** in **Safari on iPhone**.
+1. Open **https://nudge-app-beige.vercel.app** in **Safari on iPhone**.
 2. Tap **Share** → **Add to Home Screen**.
 3. Open **Nudge** and tap the orange **Speak** button, use your iPhone keyboard dictation mic, or tap a 1-click sample phrase!
 
